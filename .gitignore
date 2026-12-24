@@ -1,0 +1,27 @@
+__pycache__/
+*.pyc
+*.log
+
+# datasets / pretrained models / outputs
+datasets/
+pretrained_models/
+results/
+logs/
+videos/
+audio/
+frames/
+
+# checkpoints
+checkpoints/
+*.pt
+*.pth
+*.ckpt
+*.bin
+*.safetensors
+
+# env / editor
+.env
+.venv/
+venv/
+.DS_Store
+.vscode/

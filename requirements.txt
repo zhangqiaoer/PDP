@@ -1,0 +1,16 @@
+# Core dependencies (versions follow the environment.yml used for the experiments)
+torch==2.4.0
+torchaudio==2.4.0
+transformers==4.43.0
+numpy==2.0.1
+pandas==2.3.3
+scipy==1.13.1
+scikit-learn==1.6.1
+matplotlib==3.9.2
+tqdm==4.67.1
+pynvml==12.0.0
+librosa==0.11.0
+
+# Only required by the optional preprocessing scripts in data/preprocessing/
+face-recognition==1.2.3
+facenet_pytorch==0.4.0
